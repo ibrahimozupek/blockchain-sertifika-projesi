@@ -31,7 +31,7 @@ services:
       - hardhat
     networks:
       - certnet
-    command: ["bash","-lc","npm install && npm run start"]
+    command: ["sleep", "infinity"]
 
 networks:
   certnet:
